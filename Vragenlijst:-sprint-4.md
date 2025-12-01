@@ -1,17 +1,34 @@
  
 ### Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden. <br>
 
-Ik ben nu in sprint 4 daar goed mee op weg ,ik maak gebruik van issues om taken die ik nog niet voltiood heb en dat zet ik in een project board:
+
+🤓
+
+🍗
+
+😅
+
+
+🤓
+> Ik ben nu in sprint 4 daar goed mee op weg ,ik maak gebruik van issues om taken die ik nog niet voltiood heb en dat zet ik in een project board:
 https://github.com/users/Svenvandijk22/projects/1/views/11
 
-Fork en Clonen heb ik gedaan in al mijn projecten: https://svenvandijk22.github.io/look-and-feel-corporate-identity/
+> Fork en Clonen heb ik gedaan in al mijn projecten: https://svenvandijk22.github.io/look-and-feel-corporate-identity/
 
-en commits van mijn project sprint 4:
+> en commits van mijn project sprint 4: https://github.com/fdnd-task/look-and-feel-corporate-identity/compare/main...Svenvandijk22:look-and-feel-corporate-identity:main
 
 
-
+<br>
  
-Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn.
+### Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn.
+
+🤓
+
+ Ik weet van html elementen af en wat tags en attributen zijn:
+
+
+
+
  
 Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.
  
