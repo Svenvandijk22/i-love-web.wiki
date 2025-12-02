@@ -20,17 +20,24 @@ https://github.com/users/Svenvandijk22/projects/1/views/11
 
 <br>
  
+
 ### Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn.
 
-🤓
-
- Ik weet van html elementen af en wat tags en attributen zijn:
 
 
+🍗
+> Ik weet van html elementen af en wat tags en attributen zijn wat ik in de buurtcampus site heb toegepast:  https://github.com/Svenvandijk22/look-and-feel-corporate-identity/blob/main/index.html#L42-L48   
 
 
  
-Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.
+### Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code
+
+🍗
+> in mijn figma bestand kan je zien dat ik meerdere ontwerpen in mijn bestand heb zitten en uiteindelijk een definitiefe ontwerp die ik uitwerk in code:
+https://www.figma.com/design/EKDj1l2r2dLJIMyca7QGCa/Buurcampus-hva?node-id=0-1&p=f&t=HdAtYbxYTWKPw7dq-0
+
+
+
  
 Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen welke ik inzet, en ze toepassen en combineren.
  
