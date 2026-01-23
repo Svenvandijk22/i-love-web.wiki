@@ -51,22 +51,23 @@ https://www.figma.com/design/EKDj1l2r2dLJIMyca7QGCa/Buurcampus-hva?node-id=0-1&p
 🍗
 > ik heb in sprint 3 een wcag audit test gedaan:
 https://github.com/Svenvandijk22/all-human-accessible-website/wiki/wcag-audit-test
+🍗
  
 
 
 ### Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg.
 
-> Ik heb een breakdown schets in figma waarin ik in mijn ontwerp elk html element benoem: https://www.figma.com/design/EKDj1l2r2dLJIMyca7QGCa/Buurcampus-hva?node-id=0-1&t=w4XuI8w6CkweLEJo-1
+> Ik heb een breakdown schets in figma waarin ik in mijn ontwerp elk html element benoem: https://www.figma.com/design/EKDj1l2r2dLJIMyca7QGCa/Buurcampus-hva?node-id=0-1&t=w4XuI8w6CkweLEJo-1 🍗
  
-### Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier.
+### Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier. 🍗
 
 
  
-Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten.
+### Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten. 🍗
  
-Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren.
+### Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren. 🍗
  
-Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen.
+### Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen.
  
 Ik weet wat in CSS specificity, cascade en inheritance betekenen, en kan deze onderwerpen via een schets uitleggen aan iemand anders.
  
