@@ -48,18 +48,18 @@ https://www.figma.com/design/EKDj1l2r2dLJIMyca7QGCa/Buurcampus-hva?node-id=0-1&p
 ### Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken.
 
 
-🍗
+🤓
 > ik heb in sprint 3 een wcag audit test gedaan:
 https://github.com/Svenvandijk22/all-human-accessible-website/wiki/wcag-audit-test
-🍗
+😅
  
 
 
 ### Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg.
 
-> Ik heb een breakdown schets in figma waarin ik in mijn ontwerp elk html element benoem: https://www.figma.com/design/EKDj1l2r2dLJIMyca7QGCa/Buurcampus-hva?node-id=0-1&t=w4XuI8w6CkweLEJo-1 🍗
+> Ik heb een breakdown schets in figma waarin ik in mijn ontwerp elk html element benoem: https://www.figma.com/design/EKDj1l2r2dLJIMyca7QGCa/Buurcampus-hva?node-id=0-1&t=w4XuI8w6CkweLEJo-1 🤓
  
-### Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier. 🍗
+### Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier. 
 
 
  
