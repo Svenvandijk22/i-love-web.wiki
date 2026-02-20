@@ -1,30 +1,30 @@
 # Vragenlijst sprint 7
 
-Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken
+Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken 🫣
 
-Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code
+Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code😅
 
-Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is
+Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is 🫣
 
-Ik heb een strategie voor debuggen in NodeJS, en weet hoe ik console.log() in kan zetten en uit kan lezen op de server
+Ik heb een strategie voor debuggen in NodeJS, en weet hoe ik console.log() in kan zetten en uit kan lezen op de server 🫣
 
-Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken
+Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken 🤓
 
-Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp
+Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp 😅
 
-Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken
+Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken 😅
 
-Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen
+Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen 🫣
 
-Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is
+Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is 😅
 
-Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints
+Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints 😅
 
-Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen
+Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen 🫣
 
-Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen
+Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen 🫣
 
-Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials
+Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials 😅
 
 Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken
 
