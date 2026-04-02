@@ -2,7 +2,7 @@
 
 Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken 🫣
 
-Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code😅
+Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code 😅
 
 Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is 🫣
 
@@ -26,26 +26,28 @@ Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inh
 
 Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials 😅
 
-Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken
+Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken 🫣
 
-Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter
+Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter 🫣
 
-Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view
+Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view 🫣
 
-Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript
+Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript 😅
 
-Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises
+Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises 😅
 
-Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS
+Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS 😅
 
-Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views
+Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views 😅
 
-Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter
+Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter 🫣
 
-Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code
+Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code 🫣
 
-Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix
+Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix 🫣
 
-Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen
+Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen 🫣
 
 Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection
+
+😅
