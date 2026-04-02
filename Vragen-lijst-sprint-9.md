@@ -79,20 +79,29 @@ Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen
 Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views 😅
 https://github.com/Svenvandijk22/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L167-L187
 
-Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter 🫣
+Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter 😅
 
 https://github.com/Svenvandijk22/the-web-is-for-everyone-interactive-functionality/blob/main/views/index.liquid#L76-L81
 
 
-Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code 🫣
+Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code 😅
+
+https://github.com/Svenvandijk22/the-web-is-for-everyone-interactive-functionality/blob/main/views/index.liquid
 
 
 
-Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix 🫣
+Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix 😅
+
+https://www.figma.com/design/d7JZjW12L9YsQIN8LH1fhM/milledoni-ontwerp?node-id=0-1&t=Q8pXyzNeuIZ5KxEU-1
+
 
 Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen 🫣
 
+`??????`
+
+
+
 Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection
 
-😅
+😅 https://github.com/Svenvandijk22/progressive-enhancement/blob/main/carrousel.html
 
