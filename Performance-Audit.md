@@ -33,4 +33,10 @@ _Een geforceerde dynamische aanpassing vindt plaats als JavaScript geometrische 
 _Tikinteracties kunnen [tot 300 ms vertraagd](https://developer.chrome.com/blog/300ms-tap-delay-gone-away/?utm_source=lighthouse&utm_medium=devtools) worden als het kijkvenster niet is geoptimaliseerd voor mobiel._
 
 
+Verklein de css
+<br>
+<br>
+Als je css-bestanden verkleint, kun je de omvang van netwerkpayloads verkleinen
+
+
 
