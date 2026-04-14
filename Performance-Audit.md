@@ -1,7 +1,7 @@
 # score
 <img width="1099" height="713" alt="Schermopname (250)" src="https://github.com/user-attachments/assets/d40af10a-a8f0-4d1d-a862-48c8546203d8" />
 
-
+# passes audits
 
 **Vertraging van documentverzoek**
 
@@ -80,5 +80,16 @@ Door CSS-bestanden te verkleinen, wordt de hoeveelheid data (de netwerkpayload) 
 <br>
 <br>
 
+# Failed audits
+
+### Verkort de JavaScript-uitvoeringstijd 
+
+De website gebruikt veel JavaScript, waardoor het verwerken laden, lezen en uitvoeren van deze code ongeveer 1,7 seconden duurt.De browser moet al deze JavaScript eerst verwerken voordat de website goed werkt. Dit kost tijd en zorgt ervoor dat de website traag reageert. Gebruikers merken dit doordat knoppen later reageren of de pagina langzaam voelt
+
+
+**Oplossingen**
+
+* Minder JavaScript gebruikenVerwijder onnodige of ongebruikte code.
+* Bestanden kleiner maken Zorg dat JavaScript-bestanden zo klein mogelijk is.
 
 
