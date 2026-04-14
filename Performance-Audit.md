@@ -92,4 +92,38 @@ De website gebruikt veel JavaScript, waardoor het verwerken laden, lezen en uitv
 * Minder JavaScript gebruikenVerwijder onnodige of ongebruikte code.
 * Bestanden kleiner maken Zorg dat JavaScript-bestanden zo klein mogelijk is.
 
+<br>
+<br>
 
+**Primaire threadbewerkingen minimaliseren**
+
+De browser is te lang bezig op de primaire thread. In dit geval duurt dat ongeveer 3,1 seconden. De primaire thread is het deel van de browser dat belangrijke taken uitvoert, zoals het verwerken van JavaScript, het opmaken van de pagina en het reageren op acties van de gebruiker.
+
+
+**Oplossingen**
+
+* Ongebruikte CSS verwijderen
+* Maak afbeeldingen kleiner en gebruik moderne formaten, zodat ze sneller laden en minder werk kosten voor de browser.
+
+
+<br>
+<br>
+
+**Afbeeldingselementen hebben geen expliciete width en height**
+
+De browser weet van tevoren niet hoeveel ruimte hij moet vrijhouden voor de afbeelding. Daardoor wordt de pagina eerst zonder afbeelding weergegeven, en zodra de afbeelding geladen is, verschuift de layout.
+
+
+**Oplossingen**
+
+* Geef afbeeldingen altijd een vaste width en height mee in de HTML
+* Of style het met CSS
+
+
+### Pagina heeft herstel van Back-Forward Cache voorkomen 
+
+De Back-Forward Cache is een techniek in de browser waarbij een pagina tijdelijk wordt opgeslagen wanneer je deze verlaat. Als je daarna op de terugknop of klikt kan de pagina meteen worden getoond zonder opnieuw te laden. 
+
+**Oplossingen**
+
+* Zorg ervoor dat de WebSocket-verbinding automatisch wordt afgesloten zodra de gebruiker de pagina verlaat.
