@@ -31,11 +31,26 @@ Als een pagina een grote DOM heeft (dus heel veel elementen), kan dit ervoor zor
 
 _Verwijder grote, dubbele JavaScript-modules uit bundels, zodat er minder onnodige bytes worden verbruikt door netwerkactiviteit._
 
+### In mijn eigen woorden:
+Gedupliceerd JavaScript betekent dat dezelfde code meerdere keren in een website voorkomt. Dit kan gebeuren als verschillende bestanden of modules dezelfde functies bevatten.
+
+
+<br>
+<br>
+
 
 **Gedwongen dynamische aanpassing**
-<br>
-<br>
+
 _Een geforceerde dynamische aanpassing vindt plaats als JavaScript geometrische eigenschappen (zoals offsetWidth) opvraagt nadat stijlen zijn ongeldig gemaakt door een wijziging in de DOM-status. Dit kan leiden tot slechte prestaties. Meer informatie over [gedwongen dynamische aanpassingen](https://developers.google.com/web/fundamentals/performance/rendering/avoid-large-complex-layouts-and-layout-thrashing?utm_source=lighthouse&utm_medium=devtools#avoid-forced-synchronous-layouts) en mogelijke beperkende maatregelen_
+
+### In mijn eigen woorden:
+
+Een geforceerde dynamische aanpassing gebeurt wanneer JavaScript informatie opvraagt over de grootte of positie van een element (zoals breedte of hoogte), terwijl de browser die informatie nog niet heeft bijgewerkt na een verandering op de pagina.
+
+
+
+<br>
+<br>
 
 
 **Kijkvenster optimaliseren voor mobiel**
@@ -43,11 +58,27 @@ _Een geforceerde dynamische aanpassing vindt plaats als JavaScript geometrische 
 <br>
 _Tikinteracties kunnen [tot 300 ms vertraagd](https://developer.chrome.com/blog/300ms-tap-delay-gone-away/?utm_source=lighthouse&utm_medium=devtools) worden als het kijkvenster niet is geoptimaliseerd voor mobiel._
 
+### In mijn eigen woorden:
+
+Op mobiele apparaten kan er een kleine vertraging zitten tussen het moment dat een gebruiker op het scherm tikt en wanneer de website reageert
+Dit gebeurt wanneer een website niet goed is ingesteld voor mobiele apparaten.
+
+<br>
+<br>
+
 
 Verklein de css
-<br>
-<br>
+
 Als je css-bestanden verkleint, kun je de omvang van netwerkpayloads verkleinen
+
+
+### In mijn eigen woorden:
+CSS-bestanden bepalen hoe een website eruitziet (zoals kleuren, lettertypes en layout). Als deze bestanden groot zijn, duurt het langer voordat ze zijn gedownload door de browser.
+
+Door CSS-bestanden te verkleinen, wordt de hoeveelheid data (de netwerkpayload) kleiner. Dit betekent dat de browser minder hoeft te downloaden, waardoor de website sneller kan laden.
+
+<br>
+<br>
 
 
 
