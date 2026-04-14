@@ -130,3 +130,21 @@ De Back-Forward Cache is een techniek in de browser waarbij een pagina tijdelijk
 **Oplossingen**
 
 * Zorg ervoor dat de WebSocket-verbinding automatisch wordt afgesloten zodra de gebruiker de pagina verlaat.
+
+## desktop
+<img width="1033" height="489" alt="Schermopname (251)" src="https://github.com/user-attachments/assets/398c8b74-2182-4982-8cf4-8b10ce31a357" />
+
+de grote verschillen tussen desktop en mobiel
+
+****1. Langere laadtijden op mobiel****
+
+Op mobiel duurt het laden vaak langer dan op desktop.
+
+****2. Meer problemen met de primaire thread****
+
+In de mobile test zie je vaak dat de primaire thread zwaarder belast wordt.
+
+****3. Afbeeldingen zorgen op mobiel sneller voor problemen****
+
+
+
