@@ -119,6 +119,9 @@ De browser weet van tevoren niet hoeveel ruimte hij moet vrijhouden voor de afbe
 * Geef afbeeldingen altijd een vaste width en height mee in de HTML
 * Of style het met CSS
 
+<br>
+<br>
+
 
 ### Pagina heeft herstel van Back-Forward Cache voorkomen 
 
