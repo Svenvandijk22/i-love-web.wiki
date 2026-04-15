@@ -147,4 +147,11 @@ In de mobile test zie je vaak dat de primaire thread zwaarder belast wordt.
 ****3. Afbeeldingen zorgen op mobiel sneller voor problemen****
 
 
+ # PageSpeed Insights
+
+
+
+<img width="1221" height="814" alt="Schermopname (252)" src="https://github.com/user-attachments/assets/d1f33c16-5221-42b4-9c81-cf7bcb3fff6c" />
+
+<img width="1234" height="783" alt="Schermopname (254)" src="https://github.com/user-attachments/assets/343f202d-2342-478d-91d0-c823172d612c" />
 
