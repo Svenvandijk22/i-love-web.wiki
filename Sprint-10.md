@@ -1,9 +1,10 @@
 **1 Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten**
+
 ik heb snap dat client side java script voor extra features is zoals animatie en serverside is om dingen te posten
 
 <br>
 
-Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 
+2 Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 
 Ik kan GET en POST routes aanmaken en request parameters gebruiken 
 Ik kan server-side JSON data fetchen uit een REST API
 Ik kan data uit een REST API filteren, sorteren en zoeken via query parameters
