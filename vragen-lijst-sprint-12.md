@@ -69,13 +69,17 @@ _voorbeelden van issue hoe ik het perfect heb toegepast:_ https://github.com/Sve
 
 **3 punten**
 
-13 Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers 
+`13 Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers `
+
+vorrbeeld: https://github.com/Svenvandijk22/proof-of-concept/blob/main/public/client.js#L54-L57
 
 2 punten
 
-14 Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten 2 punten ik heb dit meerdere keren in me routes gezet alleen vind ik het soms nog verwarrend
+`14 Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten `
 
-15 Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop 0 punten :(
+_ik heb dit meerdere keren in me routes gezet _ https://github.com/Svenvandijk22/proof-of-concept/blob/main/server.js
+
+15 Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop 
 
 16 Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen 0 punten
 
