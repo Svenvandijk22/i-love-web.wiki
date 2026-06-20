@@ -79,17 +79,45 @@ vorrbeeld: https://github.com/Svenvandijk22/proof-of-concept/blob/main/public/cl
 
 _ik heb dit meerdere keren in me routes gezet _ https://github.com/Svenvandijk22/proof-of-concept/blob/main/server.js
 
-15 Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop 
+`15 Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop `
 
-16 Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen 0 punten
+promises: https://github.com/Svenvandijk22/proof-of-concept/blob/main/server.js#L43
+global scope: https://github.com/Svenvandijk22/proof-of-concept/blob/main/public/client.js#L54-L57
+lokale scope: https://github.com/Svenvandijk22/proof-of-concept/blob/main/public/client.js#L93
 
-17 Ik weet hoe ik formulieren pro-actief kan valideren met client-side code 0 punten
+16 Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen 
+voorbeelden: https://github.com/MaartentePoele/pleasurable-ui/pulls?q=is%3Apr+is%3Aclosed
+2 punten
 
-18 Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf 2 punten
+`17 Ik weet hoe ik formulieren pro-actief kan valideren met client-side code `
 
-19 Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen 1 punten
+_Proactieve validatie betekent dat een formulier al tijdens het invullen controleert of gegevens geldig zijn, zodat gebruikers direct feedback krijgen en fouten kunnen herstellen voordat het formulier wordt verzonden._
 
-20 Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren 0 punten 21 Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen
+2 punten
 
-0punten 22 Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen Ik kan scroll-driven animations inzetten om de UI beter te maken Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
+`18 Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf `
+
+3 punten :)
+
+`19 Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen `
+
+2 punten
+
+`20 Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren.`
+
+_core Web Vitals zijn metingen van Google die de gebruikerservaring beoordelen verder heb ik een issue van een uitgebreide performence test._
+
+https://github.com/Svenvandijk22/user-experience-enhanced-website/issues/11
+
+
+`21 Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen`
+
+_Perceived performance gaat niet over hoe snel een website daadwerkelijk is, maar over hoe snel deze aanvoelt voor de gebruiker._
+
+loading en succe state: https://github.com/Svenvandijk22/proof-of-concept/blob/main/public/client.js#L196-L235
+gelijk wisselen tussne thumbnails: https://github.com/Svenvandijk22/proof-of-concept/blob/main/public/client.js#L1-L32
+
+22 Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen Ik kan scroll-driven animations inzetten om de UI beter te maken Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
+
+dit heb ik allemaal perfect toegepast op de galerij: https://github.com/Svenvandijk22/proof-of-concept/issues/5
 
