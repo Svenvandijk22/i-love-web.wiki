@@ -63,9 +63,15 @@ https://github.com/Svenvandijk22/user-experience-enhanced-website/blob/main/view
 _voorbeeld van een issue hoe ik test resultaten heb verwerkt:_ https://github.com/Svenvandijk22/proof-of-concept/issues/12 <br>
 **3 punten **
 
-12 Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement 2 punten ik weet dat client side js boedoelt is om de ux te verbeteren
+`12 Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement `
 
-13 Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers 2 punten
+_voorbeelden van issue hoe ik het perfect heb toegepast:_ https://github.com/Svenvandijk22/proof-of-concept/issues/5
+
+**3 punten**
+
+13 Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers 
+
+2 punten
 
 14 Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten 2 punten ik heb dit meerdere keren in me routes gezet alleen vind ik het soms nog verwarrend
 
