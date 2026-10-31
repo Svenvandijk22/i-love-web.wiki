@@ -219,7 +219,7 @@ Bij het ontwerpen heb ik rekening gehouden met verschillende situaties waarin ge
 
 Ik heb gekeken naar kleine details die de gebruikerservaring verbeteren, zoals de animatie van mijn filterknop en het ontwerp van een voortgangsmeter voor de bingokaart.
 
-## Git, Scrum & Projectmanagement
+
 
 ### 27. Ik kan mijn code laten voldoen aan vastgestelde codeconventies en git flow.
 
