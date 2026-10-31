@@ -1,7 +1,7 @@
 
 # Vragenlijst Sprint 15
 
-Deze vragenlijst gebruik ik om inzicht te krijgen in mijn eigen vaardigheden en ontwikkelpunten. Door mijn scores te vergelijken met Sprint 14 kan ik zien waarin ik ben gegroeid en waar ik nog aan wil werken.
+
 
 ## JavaScript & SvelteKit
 
@@ -165,7 +165,7 @@ Ik heb gebruikgemaakt van native HTML-elementen, zoals formulieren en de Popover
 
 Ik heb een CSS-animatie toegevoegd waarbij het pijltje van de filterknop draait wanneer het filtermenu geopend wordt.
 
-## Accessibility, Performance & UX
+
 
 ### 21. Ik kan formulieren bouwen met goede validatie, client-side en server-side.
 
