@@ -101,7 +101,7 @@ Ik heb Atomic Design gebruikt om mijn componenten in te delen in atoms, molecule
 
 Ik heb meer ervaring opgedaan met SvelteKit, maar heb nog geen uitgebreide vergelijking gemaakt met andere frameworks.
 
-## Design & Responsive Development
+
 
 ### 13. Ik kan een informatiearchitectuur opzetten en overbrengen aan anderen.
 
